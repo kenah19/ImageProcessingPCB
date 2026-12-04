@@ -71,6 +71,70 @@ st.markdown(
     <style>
     .stApp {
         background-color: #0b1118;
+        color: #e6edf3;
+        color-scheme: dark;
+    }
+
+    /* Keep native Streamlit text readable on the custom dark background. */
+    .stApp h1, .stApp h2, .stApp h3,
+    .stApp [data-testid="stWidgetLabel"] p {
+        color: #f8fafc;
+    }
+
+    .stApp [data-testid="stCaptionContainer"],
+    .stApp [data-testid="stCaptionContainer"] p,
+    .stApp [data-testid="stImageCaption"] {
+        color: #bdcbdc;
+    }
+
+    .stApp [data-testid="stFileUploaderDropzone"] {
+        background-color: #162231;
+        border: 1px dashed #71869e;
+        color: #e6edf3;
+    }
+
+    .stApp [data-testid="stFileUploaderDropzone"] span,
+    .stApp [data-testid="stFileUploaderDropzone"] small {
+        color: #d1dce8;
+    }
+
+    .stApp [data-testid="stFileUploaderDropzone"] button,
+    div.stButton > button,
+    div.stDownloadButton > button {
+        background-color: #203247;
+        color: #f8fafc;
+        border: 1px solid #71869e;
+    }
+
+    .stApp [data-testid="stFileUploaderDropzone"] button:hover,
+    div.stButton > button:hover,
+    div.stDownloadButton > button:hover {
+        background-color: #304b68;
+        color: #ffffff;
+        border-color: #93c5fd;
+    }
+
+    div.stButton > button[kind="primary"] {
+        background-color: #1d4ed8;
+        color: #ffffff;
+        border-color: #93c5fd;
+    }
+
+    div.stButton > button[kind="primary"]:hover {
+        background-color: #1e40af;
+    }
+
+    .stApp button:focus-visible {
+        outline: 3px solid #93c5fd;
+        outline-offset: 3px;
+    }
+
+    div.stButton > button:disabled,
+    div.stDownloadButton > button:disabled {
+        background-color: #182331;
+        color: #aab8c8;
+        border-color: #42546a;
+        opacity: 1;
     }
 
     .block-container {
@@ -133,12 +197,12 @@ st.markdown(
     }
 
     .mainSubtitle {
-        color: #a8b4c4;
+        color: #c4d0df;
         font-size: 16px;
     }
 
     .stepDescription {
-        color: #9aa9ba;
+        color: #bdcbdc;
         font-size: 14px;
         margin-top: -8px;
         margin-bottom: 14px;
@@ -185,7 +249,7 @@ st.markdown(
     }
 
     .metricLabel {
-        color: #8f9dac;
+        color: #bdcbdc;
         font-size: 14px;
         margin-bottom: 6px;
     }
@@ -1315,7 +1379,7 @@ st.markdown(
 🎨 Suggested PCB Drawing Colours
 </div>
 
-<div style="color: #9aa9ba; font-size: 14px; margin-bottom: 12px;">
+<div style="color: #bdcbdc; font-size: 14px; margin-bottom: 12px;">
 When editing the downloaded benchmark PCB, use both or one of these green colours to simulate PCB defects (based on defect type you prefer to draw).
 </div>
 
@@ -1341,7 +1405,7 @@ RGB: (48, 110, 30)
 
 </div>
 
-<div style="color: #9aa9ba; font-size: 14px; margin-top: 15px; margin-bottom: 5px;">
+<div style="color: #bdcbdc; font-size: 14px; margin-top: 15px; margin-bottom: 5px;">
 💡Drawing Tip: Draw a clearly visible defect with sufficient thickness. Extremely thin or faint modifications may be removed during image filtering and defect localisation.
 </div>
 
